@@ -1,4 +1,222 @@
+<!doctype html>
+<html>
 
+<!-- Mirrored from thememarch.com/demo/html/ocher/index.html by HTTrack Website Copier/3.x [XR&CO'2014], Mon, 22 Mar 2021 05:17:46 GMT -->
+<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=utf-8" /><!-- /Added by HTTrack -->
+<head bgcolor="red">
+	<!-- Meta Tags -->
+	<meta charset="utf-8">
+	<meta http-equiv="x-ua-compatible" content="ie=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="author" content="ThemeMarch">
+	<!-- Page Title -->
+	<title>Bitcoin Exchange | Cryptocurrency Exchange | Atomdax</title>
+	<meta name="keywords" content="Blockchain Crypto Exchange, Cryptocurrency Exchange, Bitcoin Trading, Ethereum price trend, BNB, CZ, BTC price, ETH wallet registration, LTC price, Binance, Poloniex, Bittrex, Atomdax" data-shuvi-head="true" />
+    <!-- Favicon Icon -->
+  	<link rel="icon" href="assets/img/favicon.png"> 
+	<!-- Stylesheets -->
+    <link rel="stylesheet" type="text/css" href="assets/css/plugins.css">
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/animate.min.css">
+    <link rel="stylesheet" href="assets/css/icofont.css">
+    <link rel="stylesheet" href="assets/css/flaticon.css">
+    <link rel="stylesheet" href="assets/css/fontawesome.min.css">
+    <link rel="stylesheet" href="assets/css/slick.min.css">
+    <link rel="stylesheet" href="assets/css/modal.video.min.css">
+	<link rel="stylesheet" type="text/css" href="assets/css/style.css">
+	<!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
+    <!--[if lt IE 9]>
+    <script type="text/javascript" src="assets/vendor/backward/html5shiv.js"></script>
+    <script type="text/javascript" src="assets/vendor/backward/respond.min.js"></script>
+    <![endif]-->
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/fork-awesome@1.1.7/css/fork-awesome.min.css" integrity="sha256-gsmEoJAws/Kd3CjuOQzLie5Q3yshhvmo7YNtBG7aaEY=" crossorigin="anonymous">
+	
+	
+	<style>
+/*FOOTER*/
+
+footer {
+  background: #16222A;
+  background: -webkit-linear-gradient(59deg, #3A6073, #16222A);
+  background: linear-gradient(59deg, #3A6073, #16222A);
+  color: white;
+  margin-top:100px;
+}
+
+footer a {
+  color: #fff;
+  font-size: 14px;
+  transition-duration: 0.2s;
+}
+
+footer a:hover {
+  color: #FA944B;
+  text-decoration: none;
+}
+
+.copy {
+  font-size: 12px;
+  padding: 10px;
+  border-top: 1px solid #FFFFFF;
+}
+
+.footer-middle {
+  padding-top: 2em;
+  color: white;
+}
+
+
+/*SOCİAL İCONS*/
+
+/* footer social icons */
+
+ul.social-network {
+  list-style: none;
+  display: inline;
+  margin-left: 0 !important;
+  padding: 0;
+}
+
+ul.social-network li {
+  display: inline;
+  margin: 0 5px;
+}
+
+
+/* footer social icons */
+
+.social-network a.icoFacebook:hover {
+  background-color: #3B5998;
+}
+
+.social-network a.icoLinkedin:hover {
+  background-color: #007bb7;
+}
+
+.social-network a.icoFacebook:hover i,
+.social-network a.icoLinkedin:hover i {
+  color: #fff;
+}
+
+.social-network a.socialIcon:hover,
+.socialHoverClass {
+  color: #44BCDD;
+}
+
+.social-circle li a {
+  display: inline-block;
+  position: relative;
+  margin: 0 auto 0 auto;
+  -moz-border-radius: 50%;
+  -webkit-border-radius: 50%;
+  border-radius: 50%;
+  text-align: center;
+  width: 30px;
+  height: 30px;
+  font-size: 15px;
+}
+
+.social-circle li i {
+  margin: 0;
+  line-height: 30px;
+  text-align: center;
+}
+
+.social-circle li a:hover i,
+.triggeredHover {
+  -moz-transform: rotate(360deg);
+  -webkit-transform: rotate(360deg);
+  -ms--transform: rotate(360deg);
+  transform: rotate(360deg);
+  -webkit-transition: all 0.2s;
+  -moz-transition: all 0.2s;
+  -o-transition: all 0.2s;
+  -ms-transition: all 0.2s;
+  transition: all 0.2s;
+}
+
+.social-circle i {
+  color: #595959;
+  -webkit-transition: all 0.8s;
+  -moz-transition: all 0.8s;
+  -o-transition: all 0.8s;
+  -ms-transition: all 0.8s;
+  transition: all 0.8s;
+}
+
+.social-network a {
+  background-color: #F9F9F9;
+}
+  </style>
+  
+  
+<meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.1.3/css/bootstrap.min.css">
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.3/umd/popper.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.1.3/js/bootstrap.min.js"></script>
+   <link href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet" >
+</head>
+
+<body data-spy="scroll" data-target=".tm-section-active" class="tm-green-color">
+    <!-- Start Preloader -->
+	<div id="tm-preloader">
+		<div class="tm-preloader-in">
+	        <div class="bar bar-top"></div>
+	        <div class="bar bar-right"></div>
+	        <div class="bar bar-bottom"></div>
+	        <div class="bar bar-left"></div>
+	    </div>
+	</div>
+    <!-- End Preloader -->
+    <!-- Start Site Header Wrap -->
+    <header class="tm-site-header">
+        <div class="tm-header-menu">
+            <div class="container tm-header-menu-container">
+                <div class="tm-site-branding">
+                    <!-- For Image Logo -->
+                    <a href="index.html" class="tm-logo-link">
+                        <img src="assets/img/green-logo.png" alt="" class="tm-logo">
+                        <img src="assets/img/green-logo-mobile.png" alt="" class="tm-mobile-logo">
+                    </a>
+                    <!-- For Site Title -->
+                    <!-- <span class="tm-site-title">
+                    	<a href="index.html">Ocher</a>
+                    </span> -->
+                </div>
+                <nav class="tm-primary-nav tm-section-active">
+                    <ul class="tm-primary-nav-list">
+					<li class="menu-item"><a href="https://trade.atomdax.com/trading/btcusdt" class="nav-link">Exchange</a></li>
+                        <li class="menu-item"><a href="index.html" class="nav-link">About</a></li>
+                        <li class="menu-item"><a href="index.html" class="nav-link">Faq</a></li>
+                    </ul>
+                    <div class="tm-language">
+                    	
+                    <div class="tm-menu-meta">
+                    	<a href="https://trade.atomdax.com/signin"><button class="tm-btn tm-style1 tm-with-border" data-toggle="modal" data-target="#tm-login">LOGIN</button></a>
+                    	<a href="https://trade.atomdax.com/signup"><button class="tm-btn tm-style1 tm-with-border" data-toggle="modal" data-target="#tm-signup">SIGNUP</button></a>
+                    </div>
+                </nav>
+            </div><!-- .tm-header-menu-container -->
+        </div><!-- .tm-header-menu -->
+    </header><!-- .tm-site-header -->
+    <!-- End Site Header Wrap -->
+	<div class="tm-section-active tm-fix-bar">
+		<ul class="wow fadeInRight" data-wow-duration="0.8s" data-wow-delay="0.5s">
+		    <li><a href="#home" class="nav-link"></a></li>
+		    <li><a href="#about" class="nav-link"></a></li>
+		    <li><a href="#faq" class="nav-link"></a></li>
+		</ul>
+	</div>
+	
+<div>
+
+</div>
+	<!-- Start About Section -->
+	<section class="tm-about-wrap tm-bg" id="about" style="background-image: url(https://cdn.wallpapersafari.com/12/88/VEWBIt.jpg);">
+		<div class="empty-space col-md-b90 col-xs-b55"></div>
+		<div class="container">
+ 
 
 <div class=WordSection1>
 
@@ -531,7 +749,7 @@ margin-left:0in;line-height:normal;background:white'><b><span style='font-size:
   <td style='padding:4.5pt 9.75pt 4.5pt 9.75pt'>
   <p class=MsoNormal style='margin-bottom:12.0pt;line-height:normal'><span
   style='font-size:12.0pt;font-family:"Times New Roman",serif'>[&nbsp;<a
-  href="https://github.com/Fair-Exchange/safecoinwiki/wiki/SafeTrade-API#tradingfee">TradingFee</a>&nbsp;]</span></p>
+  href="https://github.com/atomdax/atomdax/wiki/Api#tradingfee">TradingFee</a>&nbsp;]</span></p>
   </td>
  </tr>
 </table>
@@ -874,7 +1092,7 @@ margin-left:0in;line-height:normal;background:white'><b><span style='font-size:
   <td style='padding:4.5pt 9.75pt 4.5pt 9.75pt'>
   <p class=MsoNormal style='margin-bottom:12.0pt;line-height:normal'><span
   style='font-size:12.0pt;font-family:"Times New Roman",serif'><a
-  href="https://github.com/Fair-Exchange/safecoinwiki/wiki/SafeTrade-API#ticker">Ticker</a></span></p>
+  href="https://github.com/atomdax/atomdax/wiki/Api#ticker">Ticker</a></span></p>
   </td>
  </tr>
 </table>
@@ -931,7 +1149,7 @@ margin-left:0in;line-height:normal;background:white'><b><span style='font-size:
   <td style='padding:4.5pt 9.75pt 4.5pt 9.75pt'>
   <p class=MsoNormal style='margin-bottom:12.0pt;line-height:normal'><span
   style='font-size:12.0pt;font-family:"Times New Roman",serif'><a
-  href="https://github.com/Fair-Exchange/safecoinwiki/wiki/SafeTrade-API#ticker">Ticker</a></span></p>
+  href="https://github.com/atomdax/atomdax/wiki/Api#ticker">Ticker</a></span></p>
   </td>
  </tr>
 </table>
@@ -1429,7 +1647,7 @@ margin-left:0in;line-height:normal;background:white'><b><span style='font-size:
   <td style='padding:4.5pt 9.75pt 4.5pt 9.75pt'>
   <p class=MsoNormal style='margin-bottom:12.0pt;line-height:normal'><span
   style='font-size:12.0pt;font-family:"Times New Roman",serif'>[&nbsp;<a
-  href="https://github.com/Fair-Exchange/safecoinwiki/wiki/SafeTrade-API#trade">Trade</a>&nbsp;]</span></p>
+  href="https://github.com/atomdax/atomdax/wiki/Api#trade">Trade</a>&nbsp;]</span></p>
   </td>
  </tr>
 </table>
@@ -1583,7 +1801,7 @@ margin-left:0in;line-height:normal;background:white'><b><span style='font-size:
   <td style='padding:4.5pt 9.75pt 4.5pt 9.75pt'>
   <p class=MsoNormal style='margin-bottom:12.0pt;line-height:normal'><span
   style='font-size:12.0pt;font-family:"Times New Roman",serif'>[&nbsp;<a
-  href="https://github.com/Fair-Exchange/safecoinwiki/wiki/SafeTrade-API#orderbook">OrderBook</a>&nbsp;]</span></p>
+  href="https://github.com/atomdax/atomdax/wiki/Api#orderbook">OrderBook</a>&nbsp;]</span></p>
   </td>
  </tr>
 </table>
@@ -1921,7 +2139,7 @@ margin-left:0in;line-height:normal;background:white'><b><span style='font-size:
   <td style='padding:4.5pt 9.75pt 4.5pt 9.75pt'>
   <p class=MsoNormal style='margin-bottom:12.0pt;line-height:normal'><span
   style='font-size:12.0pt;font-family:"Times New Roman",serif'>[&nbsp;<a
-  href="https://github.com/Fair-Exchange/safecoinwiki/wiki/SafeTrade-API#market">Market</a>&nbsp;]</span></p>
+  href="https://github.com/atomdax/atomdax/wiki/Api#market">Market</a>&nbsp;]</span></p>
   </td>
  </tr>
 </table>
@@ -2078,7 +2296,7 @@ margin-left:0in;line-height:normal;background:white'><b><span style='font-size:
   <td style='padding:4.5pt 9.75pt 4.5pt 9.75pt'>
   <p class=MsoNormal style='margin-bottom:12.0pt;line-height:normal'><span
   style='font-size:12.0pt;font-family:"Times New Roman",serif'>[&nbsp;<a
-  href="https://github.com/Fair-Exchange/safecoinwiki/wiki/SafeTrade-API#currency">Currency</a>&nbsp;]</span></p>
+  href="https://github.com/atomdax/atomdax/wiki/Api#currency">Currency</a>&nbsp;]</span></p>
   </td>
  </tr>
 </table>
@@ -2188,7 +2406,7 @@ margin-left:0in;line-height:normal;background:white'><b><span style='font-size:
   <td style='padding:4.5pt 9.75pt 4.5pt 9.75pt'>
   <p class=MsoNormal style='margin-bottom:12.0pt;line-height:normal'><span
   style='font-size:12.0pt;font-family:"Times New Roman",serif'><a
-  href="https://github.com/Fair-Exchange/safecoinwiki/wiki/SafeTrade-API#currency">Currency</a></span></p>
+  href="https://github.com/atomdax/atomdax/wiki/Api#currency">Currency</a></span></p>
   </td>
  </tr>
 </table>
@@ -2867,7 +3085,7 @@ margin-left:0in;line-height:normal;background:white'><b><span style='font-size:
   <td style='padding:4.5pt 9.75pt 4.5pt 9.75pt'>
   <p class=MsoNormal style='margin-bottom:12.0pt;line-height:normal'><span
   style='font-size:12.0pt;font-family:"Times New Roman",serif'>[&nbsp;<a
-  href="https://github.com/Fair-Exchange/safecoinwiki/wiki/SafeTrade-API#withdraw">Withdraw</a>&nbsp;]</span></p>
+  href="https://github.com/atomdax/atomdax/wiki/Api#withdraw">Withdraw</a>&nbsp;]</span></p>
   </td>
  </tr>
 </table>
@@ -3078,7 +3296,7 @@ margin-left:0in;line-height:normal;background:white'><b><span style='font-size:
   <td style='padding:4.5pt 9.75pt 4.5pt 9.75pt'>
   <p class=MsoNormal style='margin-bottom:12.0pt;line-height:normal'><span
   style='font-size:12.0pt;font-family:"Times New Roman",serif'><a
-  href="https://github.com/Fair-Exchange/safecoinwiki/wiki/SafeTrade-API#beneficiary">Beneficiary</a></span></p>
+  href="https://github.com/atomdax/atomdax/wiki/Api#beneficiary">Beneficiary</a></span></p>
   </td>
  </tr>
 </table>
@@ -3213,7 +3431,7 @@ margin-left:0in;line-height:normal;background:white'><b><span style='font-size:
   <td style='padding:4.5pt 9.75pt 4.5pt 9.75pt'>
   <p class=MsoNormal style='margin-bottom:12.0pt;line-height:normal'><span
   style='font-size:12.0pt;font-family:"Times New Roman",serif'><a
-  href="https://github.com/Fair-Exchange/safecoinwiki/wiki/SafeTrade-API#beneficiary">Beneficiary</a></span></p>
+  href="https://github.com/atomdax/atomdax/wiki/Api#beneficiary">Beneficiary</a></span></p>
   </td>
  </tr>
 </table>
@@ -3394,7 +3612,7 @@ margin-left:0in;line-height:normal;background:white'><b><span style='font-size:
   <td style='padding:4.5pt 9.75pt 4.5pt 9.75pt'>
   <p class=MsoNormal style='margin-bottom:12.0pt;line-height:normal'><span
   style='font-size:12.0pt;font-family:"Times New Roman",serif'><a
-  href="https://github.com/Fair-Exchange/safecoinwiki/wiki/SafeTrade-API#beneficiary">Beneficiary</a></span></p>
+  href="https://github.com/atomdax/atomdax/wiki/Api#beneficiary">Beneficiary</a></span></p>
   </td>
  </tr>
 </table>
@@ -3526,7 +3744,7 @@ margin-left:0in;line-height:normal;background:white'><b><span style='font-size:
   <td style='padding:4.5pt 9.75pt 4.5pt 9.75pt'>
   <p class=MsoNormal style='margin-bottom:12.0pt;line-height:normal'><span
   style='font-size:12.0pt;font-family:"Times New Roman",serif'>[&nbsp;<a
-  href="https://github.com/Fair-Exchange/safecoinwiki/wiki/SafeTrade-API#beneficiary">Beneficiary</a>&nbsp;]</span></p>
+  href="https://github.com/atomdax/atomdax/wiki/Api#beneficiary">Beneficiary</a>&nbsp;]</span></p>
   </td>
  </tr>
 </table>
@@ -3665,7 +3883,7 @@ margin-left:0in;line-height:normal;background:white'><b><span style='font-size:
   <td style='padding:4.5pt 9.75pt 4.5pt 9.75pt'>
   <p class=MsoNormal style='margin-bottom:12.0pt;line-height:normal'><span
   style='font-size:12.0pt;font-family:"Times New Roman",serif'><a
-  href="https://github.com/Fair-Exchange/safecoinwiki/wiki/SafeTrade-API#deposit">Deposit</a></span></p>
+  href="https://github.com/atomdax/atomdax/wiki/Api#deposit">Deposit</a></span></p>
   </td>
  </tr>
 </table>
@@ -3777,7 +3995,7 @@ margin-left:0in;line-height:normal;background:white'><b><span style='font-size:
   <td style='padding:4.5pt 9.75pt 4.5pt 9.75pt'>
   <p class=MsoNormal style='margin-bottom:12.0pt;line-height:normal'><span
   style='font-size:12.0pt;font-family:"Times New Roman",serif'><a
-  href="https://github.com/Fair-Exchange/safecoinwiki/wiki/SafeTrade-API#deposit">Deposit</a></span></p>
+  href="https://github.com/atomdax/atomdax/wiki/Api#deposit">Deposit</a></span></p>
   </td>
  </tr>
 </table>
@@ -3980,7 +4198,7 @@ margin-left:0in;line-height:normal;background:white'><b><span style='font-size:
   <td style='padding:4.5pt 9.75pt 4.5pt 9.75pt'>
   <p class=MsoNormal style='margin-bottom:12.0pt;line-height:normal'><span
   style='font-size:12.0pt;font-family:"Times New Roman",serif'>[&nbsp;<a
-  href="https://github.com/Fair-Exchange/safecoinwiki/wiki/SafeTrade-API#deposit">Deposit</a>&nbsp;]</span></p>
+  href="https://github.com/atomdax/atomdax/wiki/Api#deposit">Deposit</a>&nbsp;]</span></p>
   </td>
  </tr>
 </table>
@@ -4092,7 +4310,7 @@ margin-left:0in;line-height:normal;background:white'><b><span style='font-size:
   <td style='padding:4.5pt 9.75pt 4.5pt 9.75pt'>
   <p class=MsoNormal style='margin-bottom:12.0pt;line-height:normal'><span
   style='font-size:12.0pt;font-family:"Times New Roman",serif'><a
-  href="https://github.com/Fair-Exchange/safecoinwiki/wiki/SafeTrade-API#account">Account</a></span></p>
+  href="https://github.com/atomdax/atomdax/wiki/Api#account">Account</a></span></p>
   </td>
  </tr>
 </table>
@@ -4307,7 +4525,7 @@ margin-left:0in;line-height:normal;background:white'><b><span style='font-size:
   <td style='padding:4.5pt 9.75pt 4.5pt 9.75pt'>
   <p class=MsoNormal style='margin-bottom:12.0pt;line-height:normal'><span
   style='font-size:12.0pt;font-family:"Times New Roman",serif'>[&nbsp;<a
-  href="https://github.com/Fair-Exchange/safecoinwiki/wiki/SafeTrade-API#account">Account</a>&nbsp;]</span></p>
+  href="https://github.com/atomdax/atomdax/wiki/Api#account">Account</a>&nbsp;]</span></p>
   </td>
  </tr>
 </table>
@@ -4533,7 +4751,7 @@ margin-left:0in;line-height:normal;background:white'><b><span style='font-size:
   <td style='padding:4.5pt 9.75pt 4.5pt 9.75pt'>
   <p class=MsoNormal style='margin-bottom:12.0pt;line-height:normal'><span
   style='font-size:12.0pt;font-family:"Times New Roman",serif'>[&nbsp;<a
-  href="https://github.com/Fair-Exchange/safecoinwiki/wiki/SafeTrade-API#trade">Trade</a>&nbsp;]</span></p>
+  href="https://github.com/atomdax/atomdax/wiki/Api#trade">Trade</a>&nbsp;]</span></p>
   </td>
  </tr>
 </table>
@@ -4664,7 +4882,7 @@ margin-left:0in;line-height:normal;background:white'><b><span style='font-size:
   <td style='padding:4.5pt 9.75pt 4.5pt 9.75pt'>
   <p class=MsoNormal style='margin-bottom:12.0pt;line-height:normal'><span
   style='font-size:12.0pt;font-family:"Times New Roman",serif'><a
-  href="https://github.com/Fair-Exchange/safecoinwiki/wiki/SafeTrade-API#order">Order</a></span></p>
+  href="https://github.com/atomdax/atomdax/wiki/Api#order">Order</a></span></p>
   </td>
  </tr>
 </table>
@@ -4946,7 +5164,7 @@ margin-left:0in;line-height:normal;background:white'><b><span style='font-size:
   <td style='padding:4.5pt 9.75pt 4.5pt 9.75pt'>
   <p class=MsoNormal style='margin-bottom:12.0pt;line-height:normal'><span
   style='font-size:12.0pt;font-family:"Times New Roman",serif'><a
-  href="https://github.com/Fair-Exchange/safecoinwiki/wiki/SafeTrade-API#order">Order</a></span></p>
+  href="https://github.com/atomdax/atomdax/wiki/Api#order">Order</a></span></p>
   </td>
  </tr>
 </table>
@@ -5274,7 +5492,7 @@ margin-left:0in;line-height:normal;background:white'><b><span style='font-size:
   <td style='padding:4.5pt 9.75pt 4.5pt 9.75pt'>
   <p class=MsoNormal style='margin-bottom:12.0pt;line-height:normal'><span
   style='font-size:12.0pt;font-family:"Times New Roman",serif'>[&nbsp;<a
-  href="https://github.com/Fair-Exchange/safecoinwiki/wiki/SafeTrade-API#order">Order</a>&nbsp;]</span></p>
+  href="https://github.com/atomdax/atomdax/wiki/Api#order">Order</a>&nbsp;]</span></p>
   </td>
  </tr>
 </table>
@@ -5382,7 +5600,7 @@ margin-left:0in;line-height:normal;background:white'><b><span style='font-size:
   <td style='padding:4.5pt 9.75pt 4.5pt 9.75pt'>
   <p class=MsoNormal style='margin-bottom:12.0pt;line-height:normal'><span
   style='font-size:12.0pt;font-family:"Times New Roman",serif'><a
-  href="https://github.com/Fair-Exchange/safecoinwiki/wiki/SafeTrade-API#order">Order</a></span></p>
+  href="https://github.com/atomdax/atomdax/wiki/Api#order">Order</a></span></p>
   </td>
  </tr>
 </table>
@@ -5614,7 +5832,7 @@ color:#24292E'>Get ticker of all markets (For response doc see
   <td style='padding:4.5pt 9.75pt 4.5pt 9.75pt'>
   <p class=MsoNormal style='margin-bottom:12.0pt;line-height:normal'><span
   style='font-size:12.0pt;font-family:"Times New Roman",serif'><a
-  href="https://github.com/Fair-Exchange/safecoinwiki/wiki/SafeTrade-API#tickerentry">TickerEntry</a></span></p>
+  href="https://github.com/atomdax/atomdax/wiki/Api#tickerentry">TickerEntry</a></span></p>
   </td>
   <td style='padding:4.5pt 9.75pt 4.5pt 9.75pt'>
   <p class=MsoNormal style='margin-bottom:12.0pt;line-height:normal'><span
@@ -6142,7 +6360,7 @@ color:#24292E'>Get the order book of specified market.</span></p>
   <td style='padding:4.5pt 9.75pt 4.5pt 9.75pt'>
   <p class=MsoNormal style='margin-bottom:12.0pt;line-height:normal'><span
   style='font-size:12.0pt;font-family:"Times New Roman",serif'>[&nbsp;<a
-  href="https://github.com/Fair-Exchange/safecoinwiki/wiki/SafeTrade-API#order">Order</a>&nbsp;]</span></p>
+  href="https://github.com/atomdax/atomdax/wiki/Api#order">Order</a>&nbsp;]</span></p>
   </td>
   <td style='padding:4.5pt 9.75pt 4.5pt 9.75pt'>
   <p class=MsoNormal style='margin-bottom:12.0pt;line-height:normal'><span
@@ -6162,7 +6380,7 @@ color:#24292E'>Get the order book of specified market.</span></p>
   <td style='padding:4.5pt 9.75pt 4.5pt 9.75pt'>
   <p class=MsoNormal style='margin-bottom:12.0pt;line-height:normal'><span
   style='font-size:12.0pt;font-family:"Times New Roman",serif'>[&nbsp;<a
-  href="https://github.com/Fair-Exchange/safecoinwiki/wiki/SafeTrade-API#order">Order</a>&nbsp;]</span></p>
+  href="https://github.com/atomdax/atomdax/wiki/Api#order">Order</a>&nbsp;]</span></p>
   </td>
   <td style='padding:4.5pt 9.75pt 4.5pt 9.75pt'>
   <p class=MsoNormal style='margin-bottom:12.0pt;line-height:normal'><span
@@ -6484,7 +6702,7 @@ color:#24292E'>Get your orders, result is paginated.</span></p>
   <td style='padding:4.5pt 9.75pt 4.5pt 9.75pt'>
   <p class=MsoNormal style='margin-bottom:12.0pt;line-height:normal'><span
   style='font-size:12.0pt;font-family:"Times New Roman",serif'>[&nbsp;<a
-  href="https://github.com/Fair-Exchange/safecoinwiki/wiki/SafeTrade-API#trade">Trade</a>&nbsp;]</span></p>
+  href="https://github.com/atomdax/atomdax/wiki/Api#trade">Trade</a>&nbsp;]</span></p>
   </td>
   <td style='padding:4.5pt 9.75pt 4.5pt 9.75pt'>
   <p class=MsoNormal style='margin-bottom:12.0pt;line-height:normal'><span
@@ -8132,7 +8350,7 @@ margin-left:0in;line-height:normal;background:white'><b><span style='font-size:
   <td style='padding:4.5pt 9.75pt 4.5pt 9.75pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
   normal'><span style='font-size:12.0pt;font-family:"Times New Roman",serif'>[&nbsp;<a
-  href="https://github.com/Fair-Exchange/safecoinwiki/wiki/SafeTrade-API#account">Account</a>&nbsp;]</span></p>
+  href="https://github.com/atomdax/atomdax/wiki/Api#account">Account</a>&nbsp;]</span></p>
   </td>
   <td style='padding:4.5pt 9.75pt 4.5pt 9.75pt'>
   <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
@@ -8155,6 +8373,109 @@ href="https://discord.gg/Z6euxTE">Discord</a></b>&nbsp;for live support</span></
 
 </div>
 
+
+
+	
+	 </div>
+	</section>
+	<!-- End About Section -->
+	
+
+
+
+
+
+	
+	
+
+    <!-- Start Siter Footer -->
+<footer class="mainfooter" role="contentinfo">
+  <div class="footer-middle">
+  <div class="container">
+    <div class="row">
+      <div class="col-md-3 col-sm-6">
+        <!--Column1-->
+        <div class="footer-pad">
+          <h4>Information</h4>
+          <ul class="list-unstyled">
+            <li><a href="#"></a></li>
+            <li><a href="#about">About us</a></li>
+            <li><a href="fees.html">Fees</a></li>
+            <li><a href="atom.html">ATOMDAX Token</a></li>
+            <li><a href="terms.html">Terms</a></li>
+            <li><a href="news.html">News</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="col-md-3 col-sm-6">
+        <!--Column1-->
+        <div class="footer-pad">
+          <h4>Documents</h4>
+          <ul class="list-unstyled">
+            <li><a href="ug.html">User agreement</a></li>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="aml.html">AML Policy</a></li>
+            <li><a href="api.html">API Agreement</a></li>
+            <li><a href="delisting.html">Delisting Policy</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="col-md-3 col-sm-6">
+        <!--Column1-->
+        <div class="footer-pad">
+          <h4>Support</h4>
+          <ul class="list-unstyled">
+            <li><a href="#">Contact us</a></li>
+            <li><a href="index.html">FAQ</a></li>
+            <li><a href="#">Trading API</a></li>
+            <li><a href="add.html">Add Coin</a></li>
+			<li><a href="support">Support Center</a></li>
+            <li>
+              <a href="#"></a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    	<div class="col-md-3">
+    		<h4>Follow Us</h4>
+            <ul class="social-network social-circle">
+             <li><a href="#" class="icoFacebook" title="Facebook"><i class="fa fa-facebook"></i></a></li>
+             <li><a href="#" class="icoLinkedin" title="Linkedin"><i class="fa fa-telegram"></i></a></li>
+			 <li><a href="https://discord.gg/aTAFz8JP3C"><i class="fa fa-discord"></i></a></li>
+			  <li><a href="#" class="twitter" title="twitter"><i class="fa fa-twitter"></i></a></li>
+            </ul>				
+		</div>
+    </div>
+	<div class="row">
+		<div class="col-md-12 copy">
+			<p class="text-center">© 2017 - 2021 Atomdax.com. All rights reserved</p>
+		</div>
+	</div>
+
+
+  </div>
+  </div>
+</footer>
+    <!-- End Siter Footer -->
+
+   
+
+	<!-- Scroll Up -->
+    <div id='scrollup'><i class="fa fa-angle-double-up"></i></div>
+
+	<!-- Scripts -->
+	<script src="assets/js/vendor/modernizr-3.5.0.min.js"></script>
+	<script src="assets/js/vendor/jquery-1.12.4.min.js"></script>
+    <script src="assets/js/bootstrap.min.js"></script>
+    <script src="assets/js/smoothScroll.min.js"></script>
+    <script src="assets/js/jQuery.easing.min.js"></script>
+    <script src="assets/js/wow.min.js"></script>
+    <script src="assets/js/particles.min.js"></script>
+    <script src="assets/js/mailchimp.min.js"></script>
+    <script src="assets/js/slick.min.js"></script>
+    <script src="assets/js/modal.video.min.js"></script>
+	<script src="assets/js/main.js"></script>
 </body>
 
+<!-- Mirrored from thememarch.com/demo/html/ocher/index.html by HTTrack Website Copier/3.x [XR&CO'2014], Mon, 22 Mar 2021 05:19:13 GMT -->
 </html>
