@@ -8148,7 +8148,7 @@ margin-left:0in;line-height:normal;background:white'><b><span style='font-size:
 <p class=MsoNormal style='line-height:normal;background:white'><i><span
 style='font-size:10.0pt;font-family:"Segoe UI",sans-serif;color:#24292E'>Is
 Your question not answered here? Please join us on&nbsp;<b><a
-href="https://discord.gg/Z6euxTE">Discord</a></b>&nbsp;for live support</span></i></p>
+href="https://discord.gg/Z6a2YkhrXQ">Discord</a></b>&nbsp;for live support</span></i></p>
 
 <p class=MsoNormal>&nbsp;</p>
 
